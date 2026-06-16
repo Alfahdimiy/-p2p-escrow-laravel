@@ -1,0 +1,10 @@
+{
+    "seller": {
+        "email": "seller@example.com",
+        "token": "3|5RAbqRqheNu3CKAlNEs04t8u7AT9sLv1t9bgJXFg81f93bfd"
+    },
+    "buyer": {
+        "email": "buyer@example.com",
+        "token": "4|fWVjrg7CcmwdUexWIsPKikMgGrytyQLWEs2FBQZEae1f061b"
+    }
+}
